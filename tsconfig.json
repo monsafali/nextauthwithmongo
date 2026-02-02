@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/helpers/mailer.js", "src/app/api/users/getme/route.ts", "src/helpers/cloudinary.js"  ],
   "exclude": ["node_modules"]
 }
